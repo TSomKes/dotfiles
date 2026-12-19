@@ -4,6 +4,4 @@ xset b off
 
 [ -f ~/.Xresources ] && xrdb -merge ~/.Xresources
 
-[ -f ~/.xprofile ] && . ~/.xprofile
-
 exec dwm
