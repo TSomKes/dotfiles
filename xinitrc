@@ -2,7 +2,8 @@
 
 xset b off
 
-# Make xterm notice .Xresources
-xrdb -merge ~/.Xresources
+[ -f ~/.Xresources] && xrdb -merge ~/.Xresources
+
+[ -f ~/.xprofile ] && . ~/.xprofile
 
 exec dwm

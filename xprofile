@@ -1,0 +1,2 @@
+# "capslock" is control, and vice-versa
+setxkbmap -option ctrl:swapcaps
