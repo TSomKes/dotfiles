@@ -52,7 +52,7 @@ alias bluetooth-disconnect-boombox='bluetoothctl disconnect 6F:D0:EA:C4:65:67'
 
 # Lock & Logout
 alias llock='slock & sleep 0.5 && systemctl suspend --check-inhibitors=no'
-alias llogout='loginctl terminate-session "$XDG_SESSION_ID"'
+alias llogout='loginctl terminate-user "$USER"'
 
 # PA aliases
 alias aside='capture-aside'
