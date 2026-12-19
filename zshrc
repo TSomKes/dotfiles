@@ -44,12 +44,15 @@ alias fixcaps='setxkbmap -option "ctrl:swapcaps"'   # gross hack :(
 alias steamlink='flatpak run com.valvesoftware.SteamLink'
 alias tmuxz='./tmux-start.sh'
 alias vact='. ./env/bin/activate'
-alias llogout='slock & sleep 0.5 && systemctl suspend --check-inhibitors=no'
 alias demux='devenv shell tmux'
 alias bluetooth-connect-earbuds='bluetoothctl connect 98:47:44:b4:93:ab'
 alias bluetooth-disconnect-earbuds='bluetoothctl disconnect 98:47:44:b4:93:ab'
 alias bluetooth-connect-boombox='bluetoothctl connect 6F:D0:EA:C4:65:67'
 alias bluetooth-disconnect-boombox='bluetoothctl disconnect 6F:D0:EA:C4:65:67'
+
+# Lock & Logout
+alias llock='slock & sleep 0.5 && systemctl suspend --check-inhibitors=no'
+alias llogout='loginctl terminate-session "$XDG_SESSION_ID"'
 
 # PA aliases
 alias aside='capture-aside'
