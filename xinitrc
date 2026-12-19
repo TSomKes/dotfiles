@@ -2,7 +2,7 @@
 
 xset b off
 
-[ -f ~/.Xresources] && xrdb -merge ~/.Xresources
+[ -f ~/.Xresources ] && xrdb -merge ~/.Xresources
 
 [ -f ~/.xprofile ] && . ~/.xprofile
 
